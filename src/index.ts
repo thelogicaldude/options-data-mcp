@@ -2,6 +2,15 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+// Single source of truth for the version: package.json. Never hardcode it here.
+// Resolves from dist/index.js (../package.json) and from src via tsx.
+const pkg = JSON.parse(
+  readFileSync(join(dirname(fileURLToPath(import.meta.url)), "..", "package.json"), "utf8")
+) as { version: string };
 
 const API_BASE = process.env.API_BASE || "https://api.optionsdataapi.com";
 const API_KEY = process.env.OPTIONS_DATA_API_KEY || "";
@@ -24,7 +33,7 @@ async function fetchEndpoint(path: string, params: Record<string, string> = {}) 
 
 const server = new McpServer({
   name: "options-data",
-  version: "0.1.2",
+  version: pkg.version,
 });
 
 function registerTool(
