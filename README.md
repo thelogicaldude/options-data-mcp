@@ -1,6 +1,8 @@
 # Options Data MCP Server
 
-MCP (Model Context Protocol) server that exposes Options Data API endpoints as native tools for AI agents.
+Dealer positioning, gamma exposure (GEX), VRP, IV term structure, skew and strike selection for US options — exposed as eight native tools for AI agents over the Model Context Protocol.
+
+Built on the Options Data API. Pay per call in USDC on Base (x402, no key needed) or subscribe for a monthly quota.
 
 ## Install
 

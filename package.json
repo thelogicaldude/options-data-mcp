@@ -1,8 +1,8 @@
 {
   "name": "options-data-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "mcpName": "io.github.thelogicaldude/options-data",
-  "description": "MCP server for Options Data API — gamma exposure, VRP, IV term structure, and more",
+  "description": "Options market structure data for AI agents: dealer positioning, gamma exposure (GEX), VRP, IV term structure, skew, strike and credit-spread selection. Pay per call in USDC on Base or subscribe.",
   "main": "dist/index.js",
   "bin": {
     "options-data-mcp": "dist/index.js"
@@ -35,11 +35,35 @@
   "homepage": "https://github.com/thelogicaldude/options-data-mcp#readme",
   "keywords": [
     "mcp",
+    "model-context-protocol",
     "options",
+    "options-trading",
+    "options-data",
     "gamma",
+    "gamma-exposure",
+    "gex",
+    "dealer-positioning",
+    "options-flow",
+    "volatility",
+    "implied-volatility",
+    "volatility-risk-premium",
     "vrp",
+    "term-structure",
+    "skew",
+    "credit-spread",
+    "strike-selection",
+    "earnings",
+    "screener",
+    "derivatives",
+    "quantitative-finance",
+    "algo-trading",
     "trading",
-    "ai-agent"
+    "stocks",
+    "ai-agent",
+    "llm",
+    "x402",
+    "usdc",
+    "base"
   ],
   "license": "MIT",
   "engines": {
