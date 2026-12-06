@@ -95,8 +95,8 @@ See [api.optionsdataapi.com](https://api.optionsdataapi.com) for full pricing an
 
 ## Pricing
 
-- **Subscription:** $49/mo (500 calls) or $129/mo (2,000 calls) — bypasses payment per call
-- **Pay-per-call (x402):** $0.25–$2.00 per endpoint — no signup, autonomous USDC payment
+- **Subscription:** $49/mo (1,500 calls) or $129/mo (6,000 calls) — bypasses payment per call
+- **Pay-per-call (x402):** $0.05–$0.50 per endpoint — no signup, autonomous USDC payment
 - **MCP with API key:** One subscription = all 8 tools, no per-call friction
 
 See [api.optionsdataapi.com](https://api.optionsdataapi.com) for details.
