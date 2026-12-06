@@ -1,12 +1,18 @@
 {
   "name": "options-data-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "mcpName": "io.github.thelogicaldude/options-data",
-  "description": "MCP server for Options Data API — gamma exposure, VRP, IV term structure, and more",
+  "description": "MCP server for Options Data API \u2014 gamma exposure, VRP, IV term structure, and more",
   "main": "dist/index.js",
   "bin": {
     "options-data-mcp": "dist/index.js"
   },
+  "files": [
+    "dist/",
+    "src/",
+    "README.md",
+    "tsconfig.json"
+  ],
   "type": "module",
   "scripts": {
     "build": "tsc",
@@ -27,7 +33,14 @@
     "url": "git+https://github.com/thelogicaldude/options-data-mcp.git"
   },
   "homepage": "https://github.com/thelogicaldude/options-data-mcp#readme",
-  "keywords": ["mcp", "options", "gamma", "vrp", "trading", "ai-agent"],
+  "keywords": [
+    "mcp",
+    "options",
+    "gamma",
+    "vrp",
+    "trading",
+    "ai-agent"
+  ],
   "license": "MIT",
   "engines": {
     "node": ">=18"
@@ -35,30 +48,40 @@
   "mcp": {
     "server": {
       "name": "options-data",
-      "description": "Options market structure data via the Options Data API — gamma exposure, volatility richness, IV term structure, GEX regime, strike recommendations, credit spreads, and a universe screener. Supports both subscription auth (X-API-Key header) and x402 pay-per-call (no key needed).",
+      "description": "Options market structure data via the Options Data API \u2014 gamma exposure, volatility richness, IV term structure, GEX regime, strike recommendations, credit spreads, and a universe screener. Supports both subscription auth (X-API-Key header) and x402 pay-per-call (no key needed).",
       "version": "0.1.2",
       "repository": "github.com/thelogicaldude/options-data-mcp",
       "tools": [
         {
           "name": "get_gamma",
-          "description": "Get gamma exposure profile for a ticker — shows dealer positioning, flip zone, and pin strikes",
+          "description": "Get gamma exposure profile for a ticker \u2014 shows dealer positioning, flip zone, and pin strikes",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, TSLA, SPY" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, TSLA, SPY"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
           "name": "get_vrp",
-          "description": "Get volatility richness premium — compares ATM IV to 30-day realized volatility",
+          "description": "Get volatility richness premium \u2014 compares ATM IV to 30-day realized volatility",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, TSLA" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, TSLA"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
@@ -67,53 +90,78 @@
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, SPY" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, SPY"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
           "name": "get_structure",
-          "description": "Full structure bundle — gamma, VRP, and term structure in one call",
+          "description": "Full structure bundle \u2014 gamma, VRP, and term structure in one call",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, TSLA, SPY" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, TSLA, SPY"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
           "name": "get_regime",
-          "description": "Get GEX regime — stabilizing vs destabilizing, flip zone status",
+          "description": "Get GEX regime \u2014 stabilizing vs destabilizing, flip zone status",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, SPY" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, SPY"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
           "name": "get_strikes",
-          "description": "Get recommended strikes — wheel/covered-call picks or GEX-based support/resistance",
+          "description": "Get recommended strikes \u2014 wheel/covered-call picks or GEX-based support/resistance",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. AAPL, TSLA" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. AAPL, TSLA"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
           "name": "get_credit_spread",
-          "description": "Get credit spread setup — GEX-regime-gated put/call spreads with sizing",
+          "description": "Get credit spread setup \u2014 GEX-regime-gated put/call spreads with sizing",
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Ticker symbol, e.g. SPY, QQQ" }
+              "ticker": {
+                "type": "string",
+                "description": "Ticker symbol, e.g. SPY, QQQ"
+              }
             },
-            "required": ["ticker"]
+            "required": [
+              "ticker"
+            ]
           }
         },
         {
@@ -122,9 +170,21 @@
           "inputSchema": {
             "type": "object",
             "properties": {
-              "ticker": { "type": "string", "description": "Optional ticker to focus screener on specific sector", "default": "" },
-              "min_iv": { "type": "number", "description": "Minimum IV percentage (default 60)", "default": 60 },
-              "max_results": { "type": "number", "description": "Max results to return (default 20)", "default": 20 }
+              "ticker": {
+                "type": "string",
+                "description": "Optional ticker to focus screener on specific sector",
+                "default": ""
+              },
+              "min_iv": {
+                "type": "number",
+                "description": "Minimum IV percentage (default 60)",
+                "default": 60
+              },
+              "max_results": {
+                "type": "number",
+                "description": "Max results to return (default 20)",
+                "default": 20
+              }
             },
             "required": []
           }
