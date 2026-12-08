@@ -3,7 +3,7 @@
   "name": "io.github.thelogicaldude/options-data",
   "title": "Options Data API \u2014 Dealer Positioning & GEX",
   "description": "Options data for AI agents: dealer positioning, gamma exposure (GEX). Pay per call in USDC on Base.",
-  "version": "0.1.4",
+  "version": "0.1.6",
   "websiteUrl": "https://optionsdataapi.com",
   "repository": {
     "url": "https://github.com/thelogicaldude/options-data-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "options-data-mcp",
-      "version": "0.1.4",
+      "version": "0.1.6",
       "transport": {
         "type": "stdio"
       },
